@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yudong Liu | Tsinghua University</title>
+<meta name="description" content="Yudong Liu, PhD candidate at Tsinghua University. Research on spatial intelligence for AI agents, 3D scene understanding, and structured generation.">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="YLTextSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="YLTextSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="YLTextSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
+<noscript><style>img[data-src]{display:none}</style></noscript>
+</head><body id="top">
+<header class="wrap"><a class="brand" href="#top" aria-label="Yudong Liu, home"><img src="mark.svg" alt="" width="37" height="37"></a>
+<nav aria-label="Main"><a href="#research">Research</a><a href="#funding">Honors</a><a href="#publications">Publications</a><a class="beyond-link" href="#beyond">Beyond Research</a></nav></header>
+<main>
+<section class="wrap hero" aria-label="About">
+<div class="intro"><h1>Yudong Liu <span lang="zh-Hans">刘宇栋</span></h1>
+<p class="bio">I’m a PhD candidate in the School of Software at Tsinghua University, advised by <a href="https://www.thss.tsinghua.edu.cn/en/faculty/yujiang.htm">Prof. Yu Jiang</a> and <a href="https://www.thss.tsinghua.edu.cn/en/faculty/minggu.htm">Prof. Ming Gu</a>.</p>
+<p class="bio">I study <strong>spatial intelligence</strong> through <strong>3D scene understanding</strong> and <strong>structured generation</strong>. I’m currently exploring how <strong>AI agents</strong> can build a model of the physical world from partial observations, decide where to look next, and revise that model in light of new evidence.</p>
+<div class="links"><a href="mailto:liuyd23@mails.tsinghua.edu.cn">liuyd23@mails.tsinghua.edu.cn</a><a href="https://scholar.google.com/citations?user=rXV0dHwAAAAJ&amp;hl=zh-CN">Google Scholar</a></div></div>
+<div class="portrait"><img src="portrait-864.webp" srcset="portrait-360.webp 360w, portrait-864.webp 864w" sizes="(max-width:750px) 24vw, (max-width:1280px) 32vw, 382px" fetchpriority="high" alt="Yudong Liu" width="1200" height="900"></div>
+</section>
+<section class="feature" id="research" aria-labelledby="project">
+<div class="wrap spread">
+<div class="description">
+<p class="kicker">Featured research</p><h2 id="project">BIMNet</h2>
+<div class="credits">
+<a href="https://www.tsinghua.edu.cn/en/info/1245/14523.htm"><b>Best Student Research Award <span aria-hidden="true">🏆</span></b><br>buildingSMART openBIM Awards 2025</a>
+<a href="https://doi.org/10.1016/j.autcon.2025.106096"><b>Automation in Construction</b> · 2025<br>Volume 173, Article 106096</a>
+</div>
+<p>I led the development of BIMNet, a scan-to-BIM dataset that pairs real-world point clouds with IFC models. Our benchmark measures how accurately reconstructed models preserve building geometry and topology.</p>
+<div class="links"><a href="https://thucbims.github.io/bimnet.thucbims.github.io/">Project page</a><a href="https://doi.org/10.1016/j.autcon.2025.106096">Paper</a><a href="https://github.com/LydJason/BIMNet">GitHub</a></div>
+</div>
+<figure>
+<fieldset><legend class="hidden">BIMNet example views</legend>
+<input id="overview" name="view" type="radio" checked><label for="overview">Overview</label>
+<input id="scan" name="view" type="radio"><label for="scan">Point cloud</label>
+<input id="labels" name="view" type="radio"><label for="labels">Semantics</label>
+<input id="model" name="view" type="radio"><label for="model">IFC model</label>
+<div class="plate"><img loading="lazy" src="scan.webp" alt="Matterport3D point cloud of a building interior" width="1325" height="1208"><img loading="lazy" src="labels.webp" alt="The same scan with BIMNet’s semantic labels" width="1276" height="1104"><img loading="lazy" src="model.webp" alt="The manually built reference IFC model" width="1258" height="1071"><button type="button" class="zoom" data-detail="bimnet.jpg" aria-label="Enlarge the BIMNet overview" aria-haspopup="dialog"><img fetchpriority="high" src="overview-840.webp" srcset="overview-840.webp 840w, overview-1280.webp 1280w" sizes="(max-width:750px) 89vw, (max-width:1280px) 46vw, 583px" alt="BIMNet overview showing point clouds, semantic annotations, BIM models and geometric and topological benchmarks" width="3408" height="1885"></button></div>
+</fieldset>
+</figure>
+</div></section>
+<section class="wrap funding" id="funding" aria-labelledby="fund-title">
+<h2 id="fund-title">Grants &amp; Honors</h2>
+<div class="award">
+<div class="award-meta">
+<img class="award-logo" loading="lazy" width="2000" height="391" src="nsfc-logo.webp" alt="National Natural Science Foundation of China">
+<div class="role"><strong>Principal Investigator</strong><time datetime="2027-01">Jan 2027</time> – <time datetime="2028-12">Dec 2028</time></div>
+</div>
+<div class="program">
+<h3>National Natural Science Foundation of China</h3>
+<p class="scheme">NSFC Basic Research Program for Young Students (Doctoral Candidates)</p>
+<p>In 2026, I was selected through university nomination and national peer review to lead an independent research project.</p>
+<p class="grant-title">Research on Efficient and Generalizable Structured 3D Scene Generation from Real-World Building Observations</p>
+</div></div>
+<div class="award">
+<div class="award-meta">
+<img class="award-logo" loading="lazy" width="4618" height="830" src="award-logo.webp" alt="buildingSMART Award Winner 2025">
+<div class="role"><strong>Student Research Winner</strong>Berlin, Germany · 2025</div>
+</div>
+<div class="program">
+<h3><a href="https://www.tsinghua.edu.cn/en/info/1245/14523.htm">buildingSMART openBIM Awards</a></h3>
+<p class="scheme">Best Student Research Award <span aria-hidden="true">🏆</span></p>
+<p class="recipients" aria-label="Recipients in certificate order"><b>Yudong Liu</b>, <span>Han Huang</span>, <span>Ge Gao</span>, <span>Ziyi Ke</span>, <span>Shengtao Li</span>, <span>Xiaowei Zhang</span>, <span>Ming Gu</span></p>
+<p>We received this award for <a href="#research">BIMNet</a>, our dataset and benchmark for reconstructing building information models from real-world scans.</p>
+</div></div></section>
+<section class="wrap papers" id="publications" aria-labelledby="pub">
+<h2 id="pub">Publications</h2>
+<article>
+<button type="button" class="teaser" aria-haspopup="dialog" aria-label="Enlarge MultiFloorQA figure" data-detail="multifloor-full.webp"><img data-src="preview-multifloor.webp" alt="Six cross-view spatial reasoning tasks illustrated on four floor plans" width="1318" height="690"><noscript><img loading="lazy" src="preview-multifloor.webp" alt="Six cross-view spatial reasoning tasks illustrated on four floor plans" width="1318" height="690"></noscript></button>
+<div><h3><a href="https://openreview.net/forum?id=DIPG7AX2JE">Beyond a Single Drawing: MultiFloorQA for Cross-View Spatial Reasoning in Architectural Drawings</a></h3>
+<p class="venue">ICLR · 2027</p>
+<p class="authors">Yi Zha*, <b>Yudong Liu*</b>, Chenghao Qian, Han Huang, Ge Gao, Ming Gu<span class="equal">* Equal contribution</span></p><p class="note">MultiFloorQA tests how vision-language models combine evidence across floor plans and elevations of the same building.</p></div>
+</article>
+<article>
+<button type="button" class="teaser" data-detail="inseg.svg" aria-haspopup="dialog" aria-label="Enlarge InSeg figure"><img data-src="preview-inseg.webp" alt="Point cloud correction after one click compared with the original prediction and ground truth" width="1400" height="564"><noscript><img loading="lazy" src="preview-inseg.webp" alt="Point cloud correction after one click compared with the original prediction and ground truth" width="1400" height="564"></noscript></button>
+<div><h3><a href="https://doi.org/10.1007/978-3-032-37258-1_38">InSeg: Interactive Refinement via Intent Propagation for Point Cloud Semantic Segmentation</a></h3>
+<p class="venue">ECCV · 2026</p>
+<p class="authors"><b>Yudong Liu</b>, Yunfei Li, Ge Gao, Han Huang, Ming Gu</p><p class="note">InSeg uses a click on a mislabeled point to correct a whole region while preserving earlier corrections.</p></div>
+</article>
+<article>
+<button type="button" class="teaser" data-detail="scenettt.svg" aria-haspopup="dialog" aria-label="Enlarge SceneTTT figure"><img data-src="preview-scenettt.webp" alt="SceneTTT compared with conventional point cloud segmentation under a domain shift" width="1401" height="828"><noscript><img loading="lazy" src="preview-scenettt.webp" alt="SceneTTT compared with conventional point cloud segmentation under a domain shift" width="1401" height="828"></noscript></button>
+<div><h3><a href="https://doi.org/10.1016/j.autcon.2026.107195">Label-free test-time training for cross-domain indoor point cloud semantic segmentation</a></h3>
+<p class="venue">Automation in Construction · 2026</p>
+<p class="authors"><b>Yudong Liu</b>, Yunfei Li, Ge Gao, Han Huang, Shengtao Li, Ming Gu</p><p class="note">SceneTTT uses the geometry of a new scan to adapt a segmentation model without labeled examples from the new environment.</p></div>
+</article>
+<article>
+<button type="button" class="teaser" data-detail="ifilter.jpg" aria-haspopup="dialog" aria-label="Enlarge I-Filtering figure"><img data-src="preview-ifilter.webp" alt="I-Filtering comparison of reconstructed boat shapes on the FAMOUS dataset" width="1401" height="472"><noscript><img loading="lazy" src="preview-ifilter.webp" alt="I-Filtering comparison of reconstructed boat shapes on the FAMOUS dataset" width="1401" height="472"></noscript></button>
+<div><h3><a href="https://doi.org/10.1109/TPAMI.2025.3602830">I-Filtering: Implicit Filtering for Learning Neural Distance Functions From 3D Point Clouds</a></h3>
+<p class="venue">IEEE TPAMI · 2026</p>
+<p class="authors">Shengtao Li, <b>Yudong Liu</b>, Ge Gao, Ming Gu, Yu-Shen Liu</p><p class="note">I-Filtering extends implicit filtering to unsigned distance fields, allowing it to reconstruct open surfaces while preserving sharp edges.</p></div>
+</article>
+<article>
+<button type="button" class="teaser" data-detail="bimnet.jpg" aria-haspopup="dialog" aria-label="Enlarge BIMNet figure"><img data-src="preview-bimnet.webp" alt="Overview of BIMNet modalities and benchmarks in the paper" width="1401" height="802"><noscript><img loading="lazy" src="preview-bimnet.webp" alt="Overview of BIMNet modalities and benchmarks in the paper" width="1401" height="802"></noscript></button>
+<div><h3><a href="https://doi.org/10.1016/j.autcon.2025.106096">Dataset and benchmark for as-built BIM reconstruction from real-world point cloud</a></h3>
+<p class="venue">Automation in Construction · 2025</p>
+<p class="authors"><b>Yudong Liu</b>, Han Huang, Ge Gao, Ziyi Ke, Shengtao Li, Ming Gu</p><p class="note">BIMNet provides training data and evaluation metrics for point cloud semantic segmentation and as-built BIM reconstruction.</p></div>
+</article>
+<article>
+<button type="button" class="teaser" aria-haspopup="dialog" aria-label="Enlarge Implicit Filtering figure" data-detail="implicit.svg"><img data-src="preview-implicit.webp" alt="Implicit Filtering, Figures 3 and 4. Filtering the zero level set above and sampling nearby query points below." width="760" height="319"><noscript><img loading="lazy" src="preview-implicit.webp" alt="Implicit Filtering, Figures 3 and 4. Filtering the zero level set above and sampling nearby query points below." width="760" height="319"></noscript></button>
+<div><h3><a href="https://arxiv.org/abs/2407.13342">Implicit Filtering for Learning Neural Signed Distance Functions from 3D Point Clouds</a></h3>
+<p class="venue">ECCV · 2024</p>
+<p class="authors">Shengtao Li, Ge Gao, <b>Yudong Liu</b>, Ming Gu, Yu-Shen Liu</p><p class="note">Implicit Filtering uses nearby points and distance gradients to smooth reconstructed surfaces while preserving edges and corners.</p></div>
+</article>
+<article>
+<button type="button" class="teaser" data-detail="gridformer.svg" aria-haspopup="dialog" aria-label="Enlarge GridFormer figure"><img data-src="preview-gridformer.webp" alt="GridFormer architecture, 2D point-grid transformer layer and point-grid attention" width="1870" height="1170"><noscript><img loading="lazy" src="preview-gridformer.webp" alt="GridFormer architecture, 2D point-grid transformer layer and point-grid attention" width="1870" height="1170"></noscript></button>
+<div><h3><a href="https://arxiv.org/abs/2401.02292">GridFormer: Point-Grid Transformer for Surface Reconstruction</a></h3>
+<p class="venue">AAAI · 2024</p>
+<p class="authors">Shengtao Li, Ge Gao, <b>Yudong Liu</b>, Yu-Shen Liu, Ming Gu</p><p class="note">GridFormer uses attention to exchange information between points and a regular grid, preserving fine detail when reconstructing surfaces.</p></div>
+</article>
+
+</section>
+<section class="wrap beyond" id="beyond" aria-labelledby="beyond-title">
+<h2 id="beyond-title">Beyond Research</h2>
+<div class="story">
+<div>
+<h3>Ultimate Frisbee</h3>
+<p>I play ultimate for Tsinghua University. In 2025, I was named MVP at the northern regional tournament. A year later, we finished fifth at China’s collegiate national finals, the best result in our team’s history.</p>
+</div>
+<div class="photos">
+<button type="button" aria-haspopup="dialog" aria-label="Enlarge Ultimate Frisbee" data-detail="ultimate.jpg"><img data-src="preview-ultimate.webp" alt="An ultimate player leaps to catch the disc above a defender." width="1919" height="1280"><noscript><img loading="lazy" src="preview-ultimate.webp" alt="An ultimate player leaps to catch the disc above a defender." width="1919" height="1280"></noscript></button>
+<button type="button" aria-haspopup="dialog" aria-label="Enlarge Trophy photo" data-detail="trophy.jpg"><img data-src="preview-trophy.webp" alt="Yudong Liu in a Tsinghua jersey holding a trophy on the track." width="1920" height="1280"><noscript><img loading="lazy" src="preview-trophy.webp" alt="Yudong Liu in a Tsinghua jersey holding a trophy on the track." width="1920" height="1280"></noscript></button>
+</div>
+</div>
+<div class="story">
+<div>
+<h3>Photography &amp; Academic Exchange</h3>
+<p>I explore new places through photography and film. While representing Tsinghua abroad, I filmed street interviews in <b>Türkiye</b>. My academic research has also taken me to <b>Germany</b>, <b>Sweden</b> and <b>Denmark</b>.</p>
+</div>
+<div class="photos">
+<button type="button" aria-haspopup="dialog" aria-label="Enlarge CMG studio, Istanbul" data-detail="cmg-turkiye.jpg"><img data-src="preview-cmg-turkiye.webp" alt="Yudong Liu visiting China Media Group’s Türkiye office in Istanbul." width="1920" height="1280"><noscript><img loading="lazy" src="preview-cmg-turkiye.webp" alt="Yudong Liu visiting China Media Group’s Türkiye office in Istanbul." width="1920" height="1280"></noscript></button>
+<button type="button" aria-haspopup="dialog" aria-label="Enlarge buildingSMART Summit photo" data-detail="summit-talk.jpg"><img data-src="preview-summit-talk.webp" alt="Yudong Liu speaking into a microphone at the buildingSMART International Summit." width="1920" height="1280"><noscript><img loading="lazy" src="preview-summit-talk.webp" alt="Yudong Liu speaking into a microphone at the buildingSMART International Summit." width="1920" height="1280"></noscript></button>
+</div>
+</div>
+</section>
+</main>
+<footer class="wrap"><span>Yudong Liu · Beijing, China</span><a href="mailto:liuyd23@mails.tsinghua.edu.cn">liuyd23@mails.tsinghua.edu.cn</a></footer><dialog aria-label="Research figure">
+  <div class="controls">
+    <strong id="figure-title"></strong>
+    <button type="button" id="smaller" aria-label="Zoom out">−</button>
+    <button type="button" id="reset" aria-label="Fit to window">Fit</button>
+    <button type="button" id="larger" aria-label="Zoom in">+</button>
+    <form method="dialog"><button>Close</button></form>
+  </div>
+  <div class="viewport" tabindex="0" aria-label="Figure. Use plus and minus to zoom, arrow keys to scroll."></div>
+</dialog>
+<script>
+// Only fetch paper and photo previews shortly before they enter the viewport.
+function loadPreview(img) {
+  if (!img.dataset.src) return;
+  img.src = img.dataset.src;
+  delete img.dataset.src;
+}
+const previews = document.querySelectorAll('img[data-src]');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      loadPreview(entry.target);
+      observer.unobserve(entry.target);
+    }
+  }, {rootMargin:'480px 0px'});
+  previews.forEach(img => observer.observe(img));
+} else {
+  previews.forEach(loadPreview);
+}
+const viewer = document.querySelector('dialog');
+const viewport = viewer.querySelector('.viewport');
+const smaller = viewer.querySelector('#smaller');
+const larger = viewer.querySelector('#larger');
+const reset = viewer.querySelector('#reset');
+let factor = 1;
+function setZoom(value, point) {
+  const picture = viewport.querySelector('img');
+  if (!picture || !picture.naturalWidth) return;
+  const box = viewport.getBoundingClientRect();
+  const anchor = picture.getBoundingClientRect();
+  const px = point ? point.clientX : box.x + box.width / 2;
+  const py = point ? point.clientY : box.y + box.height / 2;
+  const x = (px - anchor.x) / anchor.width;
+  const y = (py - anchor.y) / anchor.height;
+  factor = Math.max(1, Math.min(5, value));
+  const width = Math.min(viewport.clientWidth, viewport.clientHeight * picture.naturalWidth / picture.naturalHeight);
+  picture.style.width = (width * factor) + 'px';
+  picture.style.cursor = factor > 1 ? 'zoom-out' : 'zoom-in';
+  const after = picture.getBoundingClientRect();
+  viewport.scrollBy(after.x + x * after.width - px, after.y + y * after.height - py);
+  smaller.disabled = factor === 1;
+  larger.disabled = factor === 5;
+}
+smaller.onclick = () => setZoom(factor - .5);
+larger.onclick = () => setZoom(factor + .5);
+reset.onclick = () => setZoom(1);
+viewer.onkeydown = event => {
+  if (event.ctrlKey || event.metaKey || event.altKey) return;
+  if (['+', '=', '-', '0'].includes(event.key)) {
+    event.preventDefault();
+    setZoom(event.key === '0' ? 1 : factor + (event.key === '-' ? -.5 : .5));
+  }
+};
+new ResizeObserver(() => {if(viewer.open) setZoom(factor)}).observe(viewport);
+for (const button of document.querySelectorAll('.zoom, .teaser, .photos button')) {
+  button.addEventListener('click', () => {
+    const thumbnail = button.querySelector('img');
+    loadPreview(thumbnail);
+    const image = new Image();
+    image.alt = thumbnail.alt;
+    image.onload = () => {if(viewer.open && viewport.contains(image)) setZoom(factor)};
+    image.onclick = event => setZoom(factor === 1 ? 2 : 1, event);
+    viewport.replaceChildren(image);
+    viewer.querySelector('#figure-title').textContent = button.getAttribute('aria-label').replace(/^Enlarge (the )?| figure$/g,'');
+    viewer.setAttribute('aria-label', image.alt);
+    factor = 1;
+    viewer.showModal();
+    // Show the cached preview while the original loads. Keep it if the request fails.
+    image.src = thumbnail.currentSrc || thumbnail.src;
+    if (button.dataset.detail) {
+      const original = new Image();
+      original.onload = () => {
+        if (!viewer.open || !viewport.contains(image)) return;
+        original.alt = image.alt;
+        original.onclick = image.onclick;
+        original.style.width = image.style.width;
+        image.replaceWith(original);
+        setZoom(factor);
+      };
+      original.src = button.dataset.detail;
+    }
+  });
+}
+viewer.addEventListener('click', event => {
+  if (event.target === viewer) viewer.close();
+});
+viewer.addEventListener('close', () => viewport.replaceChildren());
+</script></body></html>
